@@ -1,0 +1,115 @@
+
+header{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(../netflex-background.jpg);
+    width:100%;
+    height:900px
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.logo{
+    height: 100px;
+    width: 200px;
+}
+.nav-btn{
+    display: flex;
+    border-radius: 8px;
+    gap: 10px;
+}
+.langu-btn{
+    height: 40px;
+    width: 150px;
+    color: #fff;
+    background-color: black;
+    border: 4px solid #fff;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight:400;
+    /* padding: 10px 10px 10px 10px; */
+    text-align: center;
+}
+.sine-button{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(229, 9, 20);
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.next{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.father-title{
+    margin-top: 100px;
+}
+
+.main-title{
+    font-size: 80px;
+    font-weight: bolder;
+    width: 800px;
+    margin: 0px;
+}
+.main-title-2{
+    font-size:30px;
+    /* margin-top: 50px; */
+
+}
+.main-title-3{
+    margin-top: 10px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.email-1{
+    width:350px;
+    height:70px;
+    padding-left: 10px;
+    border-radius: 8px;
+    background-color:rgba(0,0,0,0.5);
+    border: 1px solid #fff;
+    font-size: 20px;
+    color:rgba(189, 184, 184, 0.5) ;
+}
+.get-started{
+    width: 250px;
+    height: 80px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 30px;
+    color: #fff;
+    background-color: rgb(229, 9, 20) ;
+}
+
+/* media quariri for small device */
+@media screen and (max-width:576px){
+   .navbar{
+    flex-direction: column;
+   }
+   .main-title{
+    width: 100%;
+   }
+   .button {
+    flex-direction: column;
+    align-items: center;
+   }
+}
+
+/* media Quaire for medium device like ipad */
+@media screen and (min-width:576px) and (max-width:992px){
+    
+}
